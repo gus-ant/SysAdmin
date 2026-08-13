@@ -1,11 +1,11 @@
-# Antigravity Telegram Bridge
+# SysAdmin
 
 Bot Telegram que conecta tópicos de fórum à **Antigravity CLI**, permitindo controlar projetos locais remotamente via Telegram.
 
 ## Estrutura de Arquivos
 
 ```
-antel_bot/
+SysAdmin/
 ├── bot.py            # Script principal do bot
 ├── config.json       # Mapeamento tópico → pasta do projeto
 ├── .env              # Token do bot (NÃO commitar!)
@@ -18,7 +18,7 @@ antel_bot/
 ### 1. Criar e ativar ambiente virtual
 
 ```powershell
-cd e:\my_projs\antel_bot
+cd e:\my_projs\SysAdmin
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
@@ -59,8 +59,8 @@ python bot.py
    ```
 
 3. Preencha na interface:
-   - **Path:** `e:\my_projs\antel_bot\venv\Scripts\python.exe`
-   - **Startup directory:** `e:\my_projs\antel_bot`
+   - **Path:** `e:\my_projs\SysAdmin\venv\Scripts\python.exe`
+   - **Startup directory:** `e:\my_projs\SysAdmin`
    - **Arguments:** `bot.py`
 
 4. Na aba **Details** → Startup type: `Automatic`
